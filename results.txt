@@ -1,8 +1,8 @@
-JD-1 — Kakao (Seoul) (ML Engineer)
-Arjun Sharma(0.51), Karan Mehta(0.46), Sneha Patel(0.34)
+JD-1 — Kakao (ML Engineer)
+Sneha Patel(0.57), Karan Mehta(0.53), Arjun Sharma(0.40)
 
-JD-2 — Naver (Seongnam) (Backend Engineer)
-Rahul Gupta(0.92), Ananya Krishnan(0.16), Deepika Rao(0.11)
+JD-2 — Naver (Backend Engineer)
+Rahul Gupta(0.81), Ananya Krishnan(0.28), Deepika Rao(0.19)
 
-JD-3 — Line (Seoul) (Frontend Engineer)
-Priya Nair(0.64), Ananya Krishnan(0.29), Aditya Kumar(0.28)
+JD-3 — Line (Frontend Engineer)
+Aditya Kumar(0.67), Priya Nair(0.58), Ananya Krishnan(0.35)
