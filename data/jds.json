@@ -1,0 +1,5 @@
+[
+  {"id": "JD-1", "company": "Kakao (Seoul)", "role": "ML Engineer", "skills": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "SQL", "Data Visualization"], "preferred": ["NLP", "BERT", "Feature Engineering", "Statistics"]},
+  {"id": "JD-2", "company": "Naver (Seongnam)", "role": "Backend Engineer", "skills": ["Java", "Spring Boot", "MySQL", "PostgreSQL", "Microservices", "Docker", "Kubernetes"], "preferred": ["REST API", "CI/CD", "Redis"]},
+  {"id": "JD-3", "company": "Line (Seoul)", "role": "Frontend Engineer", "skills": ["JavaScript", "React", "Vue", "TypeScript", "REST API", "HTML/CSS"], "preferred": ["Node.js", "GraphQL", "Redux", "Jest", "AWS"]}
+]
